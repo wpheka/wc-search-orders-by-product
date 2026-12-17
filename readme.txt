@@ -3,7 +3,7 @@ Contributors: akshayaswaroop, wpheka
 Tags: search orders, filter orders, sku search, order search, woocommerce
 Requires at least: 6.5
 Requires PHP: 8.1
-Tested up to: 7.1.4
+Tested up to: 7.2
 Stable tag: 4.1.3
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
